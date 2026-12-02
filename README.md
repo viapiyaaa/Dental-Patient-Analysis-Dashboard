@@ -23,32 +23,32 @@ The project aims to transform raw data into meaningful insights through data cle
 
 ## 🔄 Project Workflow
 1. Data Collection
-   - Obtained the dataset from https://www.kaggle.com/datasets/arjunkumarjha1/dental-clinic 
-•	Reviewed the dataset structure, features, and data types.
-3. Data Cleaning & Preprocessing (Google Colab)
-•	Checked for missing values and duplicate records.
-•	Identified and handled inconsistent or incorrect data.
-•	Adjusted data types and standardized column formats.
-•	Prepared the cleaned dataset for further analysis.
-4. Exploratory Data Analysis (EDA)
-•	Performed descriptive statistical analysis.
-•	Explored distributions, trends, and relationships between variables.
-•	Created visualizations to identify patterns and potential insights.
-•	Formulated key business questions to guide the analysis.
-5. Data Preparation (Microsoft Excel)
-•	Exported the cleaned dataset into Excel format.
-•	Reviewed the final dataset structure.
-•	Ensured data consistency before importing it into Power BI.
-6. Dashboard Development (Microsoft Power BI)
-•	Imported the processed dataset into Power BI.
-•	Created data models, calculated measures, and KPIs using DAX.
-•	Designed interactive visualizations based on business requirements.
-•	Added slicers and filters to support dynamic data exploration.
-•	Developed dashboard pages to present key findings and performance metrics.
-7. Insights & Recommendations
-•	Identified important trends and patterns from the analysis.
-•	Highlighted key performance indicators and areas requiring attention.
-•	Provided data-driven insights to support business decision-making.
+   - Obtained the dataset from https://www.kaggle.com/datasets/arjunkumarjha1/dental-clinic
+   - Reviewed the dataset structure, features, and data types.
+2. Data Cleaning & Preprocessing (Google Colab)
+   - Checked for missing values and duplicate records.
+   - Identified and handled inconsistent or incorrect data.
+   - Adjusted data types and standardized column formats.
+   - Prepared the cleaned dataset for further analysis.
+3. Exploratory Data Analysis (EDA)
+   - Performed descriptive statistical analysis.
+   - Explored distributions, trends, and relationships between variables.
+   - Created visualizations to identify patterns and potential insights.
+   - Formulated key business questions to guide the analysis.
+4. Data Preparation (Microsoft Excel)
+   - Exported the cleaned dataset into Excel format.
+   - Reviewed the final dataset structure.
+   - Ensured data consistency before importing it into Power BI.
+5. Dashboard Development (Microsoft Power BI)
+   - Imported the processed dataset into Power BI.
+   - Created data models, calculated measures, and KPIs using DAX.
+   - Designed interactive visualizations based on business requirements.
+   - Added slicers and filters to support dynamic data exploration.
+   - Developed dashboard pages to present key findings and performance metrics.
+9. Insights & Recommendations
+    - Identified important trends and patterns from the analysis.
+    - Highlighted key performance indicators and areas requiring attention.
+    - Provided data-driven insights to support business decision-making.
 
 ## 📊 Dashboard Preview
 
@@ -61,11 +61,23 @@ The project aims to transform raw data into meaningful insights through data cle
 
 ## 📂 Repository Structure
 
-```plaintext
-├── ADMIN/
-├── USERS/
-├── service/
+```Dental-Patient-Analysis-Dashboard/
+│
+├── data/
+│   ├── raw_data.xlsx
+│   └── cleaned_data.xlsx
+│
+├── notebooks/
+│   └── data_analysis.ipynb
+│
+├── images/
+│   └── dashboard-preview.png
+│
+├── dashboard/
+│   └── project-dashboard.pbix
+│
 └── README.md
+
 ```
 
 ---
