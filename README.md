@@ -51,7 +51,8 @@ The project aims to transform raw data into meaningful insights through data cle
     - Provided data-driven insights to support business decision-making.
 
 ## 📊 Dashboard Preview
-
+<img width="592" height="672" alt="Screenshot 2026-12-08 113318" src="https://github.com/user-attachments/assets/412cce21-d2c6-475c-ad6b-7687a487f202" />
+<img width="592" height="522" alt="Screenshot 2026-12-08 113340" src="https://github.com/user-attachments/assets/819aac6a-aba2-4c4e-b478-10b8054a3a10" />
 
 ## 💡 Key Insights
 
