@@ -51,10 +51,60 @@ The project aims to transform raw data into meaningful insights through data cle
     - Provided data-driven insights to support business decision-making.
 
 ## 📊 Dashboard Preview
-<img width="592" height="676" alt="image" src="https://github.com/user-attachments/assets/9a09894a-60bf-4afc-b62b-85e466e28cbc" /> <img width="592" height="522" alt="Screenshot 2026-12-08 113340" src="https://github.com/user-attachments/assets/819aac6a-aba2-4c4e-b478-10b8054a3a10" />
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/9a09894a-60bf-4afc-b62b-85e466e28cbc" width="100%" alt="Patient Overview Dashboard"/>
+      <br/>
+      <b>Page 1 - Patient Overview</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/819aac6a-aba2-4c4e-b478-10b8054a3a10" width="100%" alt="Detailed Analysis Dashboard"/>
+      <br/>
+      <b>Page 2 - Detailed Analysis</b>
+    </td>
+  </tr>
+</table>
 
 ## 💡 Key Insights
+## Key Business Insights
 
+Based on the analysis of 897 patient records from 2023–2024, several key insights were identified:
+
+### 1. Patient Demographics
+- Adult patients represent the largest age group among clinic visitors.
+- Gender distribution is relatively balanced, with male patients accounting for approximately 52.2% and female patients 47.8%.
+- The average patient age is 42.10 years.
+
+### 2. Treatment Distribution
+- The dataset covers 10 different dental treatment types.
+- CPR + X-Ray and CPR are among the most frequently recorded treatment categories.
+- Treatment preferences vary across different age groups and genders.
+
+### 3. Dentist Workload
+- Dr. Kajal handled more patients than Dr. Karan during the analyzed period.
+- Treatment distributions also vary between the two dentists, indicating differences in patient handling patterns.
+
+### 4. Healthcare Service Utilization
+- Only 97 patients (10.8%) participated in Dental Camp programs.
+- A total of 498 patients (55.5%) underwent X-Ray examinations.
+- X-Ray utilization rates were relatively similar between Dental Camp participants (55.6%) and non-participants (55.0%).
+
+### 5. Patient Visit Trends
+- Monthly patient visits fluctuated throughout 2023–2024.
+- Patient visits showed variations between months, highlighting potential seasonal patterns in clinic attendance.
+- These trends can support operational planning and resource allocation.
+
+### 6. Business Recommendations
+Based on the findings, the following recommendations are proposed:
+
+- **Patient Segmentation:** Evaluate service needs based on patient age groups and demographics.
+- **Treatment Planning:** Ensure adequate medical resources for frequently recorded treatment categories.
+- **Workload Management:** Review patient distribution and scheduling among dentists.
+- **Program Evaluation:** Evaluate Dental Camp outreach strategies to improve patient participation.
+- **Operational Planning:** Use monthly visit trends to support staffing and service capacity planning.
+
+*Note: These findings are descriptive and reflect the available records. They do not establish causal relationships.*
 
 
 
