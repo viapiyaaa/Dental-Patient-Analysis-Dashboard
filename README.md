@@ -134,7 +134,7 @@ Based on the findings, the following recommendations are proposed:
 
 ## 📌 Project Outcome
 
-Successfully developed an end-to-end data analytics solution that transforms raw data into an interactive Power BI dashboard, enabling users to explore data, monitor key metrics, and gain meaningful business insights.
+Successfully developed an interactive Power BI dashboard based on 897 dental patient records from 2023–2024. The dashboard provides insights into patient demographics, treatment distribution, dentist workload, healthcare service utilization, and patient visit trends, supporting data-driven analysis and operational decision-making.
 
 ---
 
